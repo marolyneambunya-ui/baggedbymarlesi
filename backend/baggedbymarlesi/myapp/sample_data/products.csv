@@ -1,0 +1,11 @@
+name,category,slug,description,price,stock,image_filename,is_best_seller,is_featured,is_active
+The Sanaa Everyday Tote,Everyday Totes,sanaa-everyday-tote,"A softly structured carryall with room for your day-to-day essentials.",6800.00,12,sanaa-everyday-tote.jpg,true,true,true
+The Amani Crossbody,Crossbody Bags,amani-crossbody,"A compact hands-free favourite with an adjustable strap and a neat interior pocket.",4250.00,10,amani-crossbody.jpg,true,true,true
+The Zuri Mini Shoulder Bag,Shoulder Bags,zuri-mini-shoulder-bag,"A polished mini shoulder bag for dinners, events and all the plans in between.",5400.00,8,zuri-mini-shoulder-bag.jpg,false,true,true
+The Nia Woven Shopper,Everyday Totes,nia-woven-shopper,"A lightweight woven shopper designed for errands, market mornings and weekend escapes.",5900.00,9,nia-woven-shopper.jpg,false,false,true
+The Imani Top Handle,Top Handle Bags,imani-top-handle,"A refined top-handle silhouette with a secure closure and a removable long strap.",7250.00,6,imani-top-handle.jpg,true,true,true
+The Pendo Evening Clutch,Evening Clutches,pendo-evening-clutch,"A slim evening clutch with enough space for your phone and the little essentials.",3800.00,14,pendo-evening-clutch.jpg,false,false,true
+The Malaika Soft Hobo,Shoulder Bags,malaika-soft-hobo,"A relaxed hobo shape with a softly gathered profile for an easy everyday look.",6400.00,7,malaika-soft-hobo.jpg,false,true,true
+The Bahari Travel Weekender,Travel Bags,bahari-travel-weekender,"A roomy weekend bag with sturdy handles for short trips and overnight stays.",8900.00,5,bahari-travel-weekender.jpg,true,false,true
+The Tamu Camera Crossbody,Crossbody Bags,tamu-camera-crossbody,"A compact camera bag with a zip top and an adjustable crossbody strap.",4650.00,11,tamu-camera-crossbody.jpg,false,false,true
+The Wema Quilted Chain Bag,Evening Clutches,wema-quilted-chain-bag,"A quilted evening bag with a removable chain strap for day-to-night styling.",5600.00,6,wema-quilted-chain-bag.jpg,false,true,true

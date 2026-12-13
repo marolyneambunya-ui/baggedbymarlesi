@@ -1,0 +1,48 @@
+{% extends "admin/base_site.html" %}
+{% load i18n %}
+
+{% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">{% translate 'Home' %}</a>
+  &rsaquo; <a href="{% url 'admin:app_list' app_label='myapp' %}">Myapp</a>
+  &rsaquo; <a href="{% url 'admin:myapp_product_changelist' %}">Products</a>
+  &rsaquo; Bulk upload
+</div>
+{% endblock %}
+
+{% block content %}
+<div id="content-main">
+  <p>Upload new products from a UTF-8 CSV and optionally match images from a ZIP by filename. Existing products are never overwritten. The full CSV is validated before any products are created.</p>
+  <p><strong>Required columns:</strong> name, category, description, price, stock, image_filename. Optional columns: slug, is_best_seller, is_featured, is_active.</p>
+  <p>Image files may be in subfolders inside the ZIP; their basenames must match image_filename, including the extension. Accepted formats: JPG, PNG, WEBP.</p>
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {% if form.non_field_errors %}
+      <div class="errornote">{{ form.non_field_errors }}</div>
+    {% endif %}
+    <fieldset class="module aligned">
+      <div class="form-row">
+        {{ form.csv_file.errors }}
+        {{ form.csv_file.label_tag }}
+        {{ form.csv_file }}
+        <div class="help">{{ form.csv_file.help_text }}</div>
+      </div>
+      <div class="form-row">
+        {{ form.images_zip.errors }}
+        {{ form.images_zip.label_tag }}
+        {{ form.images_zip }}
+        <div class="help">{{ form.images_zip.help_text }}</div>
+      </div>
+      <div class="form-row">
+        {{ form.create_categories.errors }}
+        {{ form.create_categories }}
+        {{ form.create_categories.label_tag }}
+      </div>
+    </fieldset>
+    <div class="submit-row">
+      <input type="submit" value="Validate and import" class="default">
+      <a href="{% url 'admin:myapp_product_changelist' %}" class="closelink">Cancel</a>
+    </div>
+  </form>
+</div>
+{% endblock %}
